@@ -1,6 +1,7 @@
 # neovim config
 neovim config is structured clarity and scability. Each plugin is defined in its own lua file.
 use [lazyvim](https://github.com/LazyVim/LazyVim) plugin manager 
+### Plugins
 • [nvim-autopairs](https://github.com/windwp/nvim-autopairs)  
 • [bigfile.nvim](https://github.com/LunarVim/bigfile.nvim)  
 • [tokyonight.nvim](https://github.com/folke/tokyonight.nvim)  
